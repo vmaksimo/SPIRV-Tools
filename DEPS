@@ -5,7 +5,7 @@ vars = {
 
   'abseil_revision': '79ca5d7aad63973c83a4962a66ab07cd623131ea',
 
-  'effcee_revision': '19b4aa87af25cb4ee779a071409732f34bfc305c',
+  'effcee_revision': '1ceeb9a96e248dd1cc457c88a5f4de5e03519ff8',
 
   'googletest_revision': '5df0241ea4880e5a846775d3efc8b873f7b36c31',
 
