@@ -13,7 +13,7 @@ vars = {
   'protobuf_revision': 'v21.12',
 
   're2_revision': 'f8d59480c652c6ced3de7de5a54f43769c6feb1a',
-  'spirv_headers_revision': '05cc486580771e4fa7ddc89f5c9ee1e97382689a',
+  'spirv_headers_revision': '7944ae8122329d77f6618b5984bd95335828eb1a',
 }
 
 deps = {
