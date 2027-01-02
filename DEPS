@@ -7,7 +7,7 @@ vars = {
 
   'effcee_revision': '9c2d5b0294c02eea0868392463b96ab92c438e68',
 
-  'googletest_revision': '5df0241ea4880e5a846775d3efc8b873f7b36c31',
+  'googletest_revision': '4d92401b26ef192855e3604714c9b03a243c8526',
 
   # Use protobufs before they gained the dependency on abseil
   'protobuf_revision': 'v21.12',
